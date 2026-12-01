@@ -4,4 +4,4 @@
 2. [In-Memory translations (interface)](https://github.com/locize/i18next-typescript-examples/tree/main/2)
 3. [react-i18next (toc)](https://github.com/locize/i18next-typescript-examples/tree/main/3)
 4. [react-i18next (interface)](https://github.com/locize/i18next-typescript-examples/tree/main/4)
-5. [complete React.js example](https://github.com/locize/i18next-typescript-examples/tree/main/5) *(based on [this blog post](https://locize.com/blog/react-i18next/))*
+5. [React with Vite, translations loaded from Locize](https://github.com/locize/i18next-typescript-examples/tree/main/5)

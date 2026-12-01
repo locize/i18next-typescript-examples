@@ -1,4 +1,4 @@
-interface Resources {
+export default interface Resources {
   "translation": {
     "counter_one": "Changed language just once",
     "counter_other": "Changed language already {{count}} times",
@@ -17,5 +17,3 @@ interface Resources {
     }
   }
 }
-
-export default Resources;

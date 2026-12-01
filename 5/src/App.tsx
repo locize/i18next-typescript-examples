@@ -12,9 +12,10 @@ function App() {
   const [lngs, setLngs] = useState<LngRet>({ en: { nativeName: 'English' }});
 
   useEffect(() => {
-    i18n.services.backendConnector.backend.getLanguages((err: any, ret: LngRet) => {
+    i18n.services.backendConnector.backend.getOptions((err: Error | null, opts: { supportedLngs: string[] }, ret: LngRet) => {
       if (err) return // TODO: handle err...
-      setLngs(ret);
+      // only the languages that are translated (supportedLngs)
+      setLngs(Object.fromEntries(opts.supportedLngs.filter((lng) => ret[lng]).map((lng) => [lng, ret[lng]])));
     });
   }, [i18n]);
 

@@ -2,55 +2,33 @@
   "name": "simple",
   "version": "1.0.0",
   "private": true,
-  "dependencies": {
-    "i18next": "^24.0.2",
-    "i18next-browser-languagedetector": "8.0.0",
-    "i18next-locize-backend": "7.0.1",
-    "locize": "3.3.0",
-    "locize-lastused": "4.0.1",
-    "luxon": "3.5.0",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "react-i18next": "15.1.3"
-  },
-  "devDependencies": {
-    "@types/luxon": "3.4.2",
-    "@types/react": "18.3.12",
-    "@types/react-dom": "18.3.1",
-    "http-server": "14.1.1",
-    "i18next-resources-for-ts": "1.5.0",
-    "locize-cli": "8.3.0",
-    "react-scripts": "5.0.1",
-    "typescript": "5.7.2"
-  },
-  "overrides": {
-    "typescript": "5.7.2"
-  },
+  "type": "module",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "serve": "http-server -s -p 5000 build",
-    "downloadEn": "locize download --project-id=0bbc223a-9aba-4a90-ab93-ab9d7bf7f780 --language=en --ver=latest --clean=true --path=./src/@types/locales",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "downloadEn": "locize download --project-id=0bbc223a-9aba-4a90-ab93-ab9d7bf7f780 --language=en --ver=latest --cdn-type=pro --clean=true --path=./src/@types/locales",
     "interface": "i18next-resources-for-ts interface -i ./src/@types/locales -o ./src/@types/resources.d.ts",
     "update-interface": "npm run downloadEn && npm run interface && rm -rf ./src/@types/locales"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app"
-    ]
+  "dependencies": {
+    "i18next": "27.2.10",
+    "i18next-browser-languagedetector": "8.3.1",
+    "i18next-locize-backend": "10.2.1",
+    "locize": "4.8.0",
+    "luxon": "3.7.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "18.0.3"
   },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "devDependencies": {
+    "@types/luxon": "3.7.6",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "i18next-resources-for-ts": "2.1.2",
+    "locize-cli": "12.12.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.0"
   }
 }
