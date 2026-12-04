@@ -1,7 +1,7 @@
 # React with Vite, translations loaded from Locize, type-safe keys
 
 The last example of the blog post
-[Supercharge Your TypeScript App: Mastering i18next for Type-Safe Translations](https://www.locize.com/blog/i18next-typescript?from=i18next-typescript-examples#locize):
+[Supercharge Your TypeScript App: Mastering i18next for Type-Safe Translations](https://www.locize.com/blog/i18next-typescript?from=i18next-typescript-examples#no-app-bundledprovided-translations-):
 the translations stay outside the repository, in Locize, and the keys are still type-checked.
 
 Stack: React 19 · Vite 8 · TypeScript · i18next 27 · react-i18next 18 · i18next-locize-backend 10 ·
